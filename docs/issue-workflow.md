@@ -6,16 +6,19 @@ current fields and which ones are required.
 
 | Form | When to use it | Default issue type |
 | --- | --- | --- |
-| [Development task](../.github/ISSUE_TEMPLATE/development_task.yml) | Track a scoped implementation, maintenance, or design task. | Task |
+| [Development task](../.github/ISSUE_TEMPLATE/development_task.yml) | Track scoped implementation, maintenance, or design work, including individual work items for an agreed feature. | Task |
+| [Development feature](../.github/ISSUE_TEMPLATE/development_feature.yml) | Track an agreed feature the team plans to implement. | Feature |
 | [Development bug](../.github/ISSUE_TEMPLATE/development_bug.yml) | Track the fix for a known defect when the team can describe the intended behavior and scope. | Bug |
 | [Bug report](../.github/ISSUE_TEMPLATE/bug_report.yml) | Report a reproducible problem for maintainers to investigate and triage. | Bug |
-| [Feature request](../.github/ISSUE_TEMPLATE/feature_request.yml) | Propose an improvement or new capability for maintainers to evaluate. | Feature |
+| [Feature request](../.github/ISSUE_TEMPLATE/feature_request.yml) | Propose a new capability or improvement for discussion and evaluation. | Feature |
 
-Check for an existing issue before filing. When a report or request leads to a
-separate development issue, link the original so the team can follow the
-discussion and decisions. Use the [support guide](../SUPPORT.md) for usage
-questions and the [security policy](../SECURITY.md) for private vulnerability
-reporting.
+Check for an existing issue before filing. When the team agrees to implement a
+requested feature, link the Feature request from the Development feature
+issue. Link individual Development tasks to the feature they support. When a
+bug report leads to a separate Development bug, link the original report.
+
+Use the [support guide](../SUPPORT.md) for usage questions and the
+[security policy](../SECURITY.md) for private vulnerability reporting.
 
 ## Describe the scope
 
@@ -25,10 +28,10 @@ reporting.
 - Use **References and scope notes** for links to proposals, feature-map entries,
   and related issues. Record any boundaries that matter, including affected
   components and follow-up work outside the current issue.
-- Add **Acceptance criteria** to a development task when specific conditions
-  will help verify completion. On a development bug, use **Reproduction and
-  regression checks** for known reproduction steps and checks that will catch
-  the defect if it returns.
+- Add **Acceptance criteria** to a development task or feature when specific
+  conditions will help verify completion. On a development bug, use
+  **Reproduction and regression checks** for known reproduction steps and
+  checks that will catch the defect if it returns.
 - In a community report or request, put the affected behavior and context in
   the form's problem and outcome fields. Keep each issue focused on one problem
   or closely related change.
