@@ -24,8 +24,6 @@ body:
     attributes:
       label: Acceptance criteria
       description: List the conditions that must be met to consider the task complete.
-    validations:
-      required: true
 
   - type: textarea
     id: references-and-scope-notes
