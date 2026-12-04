@@ -1,0 +1,49 @@
+# ChessRealms issue workflow
+
+Open issues in the repository responsible for the work. Choose the form that
+matches what the issue needs to accomplish. The linked YAML files define the
+current fields and which ones are required.
+
+| Form | When to use it | Default issue type |
+| --- | --- | --- |
+| [Development task](../.github/ISSUE_TEMPLATE/development_task.yml) | Track a scoped implementation, maintenance, or design task. | Task |
+| [Development bug](../.github/ISSUE_TEMPLATE/development_bug.yml) | Track the fix for a known defect when the team can describe the intended behavior and scope. | Bug |
+| [Bug report](../.github/ISSUE_TEMPLATE/bug_report.yml) | Report a reproducible problem for maintainers to investigate and triage. | Bug |
+| [Feature request](../.github/ISSUE_TEMPLATE/feature_request.yml) | Propose an improvement or new capability for maintainers to evaluate. | Feature |
+
+Check for an existing issue before filing. When a report or request leads to a
+separate development issue, link the original so the team can follow the
+discussion and decisions. Use the [support guide](../SUPPORT.md) for usage
+questions and the [security policy](../SECURITY.md) for private vulnerability
+reporting.
+
+## Describe the scope
+
+- In a development issue, use **Context** for the problem, affected area, and
+  relevant background. Use **Expected outcome** to describe what should be
+  different when the work is complete.
+- Use **References and scope notes** for links to proposals, feature-map entries,
+  and related issues. Record any boundaries that matter, including affected
+  components and follow-up work outside the current issue.
+- Add **Acceptance criteria** to a development task when specific conditions
+  will help verify completion. On a development bug, use **Reproduction and
+  regression checks** for known reproduction steps and checks that will catch
+  the defect if it returns.
+- In a community report or request, put the affected behavior and context in
+  the form's problem and outcome fields. Keep each issue focused on one problem
+  or closely related change.
+
+## Use GitHub fields during triage and delivery
+
+- **Issue Type** describes the kind of work. The form sets the default shown
+  above. Confirm the type during triage and update it if the issue's purpose
+  changes.
+- **Priority** records the urgency and relative importance of the work. Set it
+  during triage using the configured Priority field and its available values.
+  Leave it unset when priority is undecided.
+- **Project Status** tracks progress on a GitHub Project. Use the project's
+  existing **Status** options and update the item as work starts, moves through
+  review, or completes.
+
+Use the GitHub fields for classification, priority, and progress so the issue
+body stays focused on context, scope, and outcomes.
