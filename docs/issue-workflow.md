@@ -1,24 +1,32 @@
 # ChessRealms issue workflow
 
-Open issues in the repository responsible for the work. Choose the form that
-matches what the issue needs to accomplish. The linked YAML files define the
-current fields and which ones are required.
+Open issues in the repository responsible for the work and check for an existing
+issue first. The linked YAML files define the current fields and which ones are
+required.
+
+## Development forms
 
 | Form | When to use it | Default issue type |
 | --- | --- | --- |
 | [Development task](../.github/ISSUE_TEMPLATE/development_task.yml) | Track scoped implementation, maintenance, or design work, including individual work items for an agreed feature. | Task |
 | [Development feature](../.github/ISSUE_TEMPLATE/development_feature.yml) | Track an agreed feature the team plans to implement. | Feature |
 | [Development bug](../.github/ISSUE_TEMPLATE/development_bug.yml) | Track the fix for a known defect when the team can describe the intended behavior and scope. | Bug |
+
+## Community forms
+
+| Form | When to use it | Default issue type |
+| --- | --- | --- |
 | [Bug report](../.github/ISSUE_TEMPLATE/bug_report.yml) | Report a reproducible problem for maintainers to investigate and triage. | Bug |
 | [Feature request](../.github/ISSUE_TEMPLATE/feature_request.yml) | Propose a new capability or improvement for discussion and evaluation. | Feature |
 
-Check for an existing issue before filing. When the team agrees to implement a
-requested feature, link the Feature request from the Development feature
-issue. Link individual Development tasks to the feature they support. When a
-bug report leads to a separate Development bug, link the original report.
+When the team agrees to implement a requested feature, link the Feature request
+from the Development feature issue. Link individual Development tasks to the
+feature they support. When a bug report leads to a separate Development bug,
+link the original report.
 
-Use the [support guide](../SUPPORT.md) for usage questions and the
-[security policy](../SECURITY.md) for private vulnerability reporting.
+The [issue chooser configuration](../.github/ISSUE_TEMPLATE/config.yml) allows
+blank issues. Use the [support guide](../SUPPORT.md) for usage questions and
+the [security policy](../SECURITY.md) for private vulnerability reporting.
 
 ## Describe the scope
 
